@@ -1,0 +1,7 @@
+pandas
+requests
+python-dotenv
+duckdb
+rapidfuzz
+usaddress
+tqdm
